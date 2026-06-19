@@ -1,0 +1,19 @@
+{
+  "name": "USPTU International Student Guide",
+  "short_name": "USPTU Guide",
+  "description": "International student guide for USPTU departments, applicants, dormitories and contacts.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f9fafb",
+  "theme_color": "#2563eb",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
